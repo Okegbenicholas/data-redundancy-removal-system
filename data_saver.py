@@ -1,0 +1,1 @@
+Receive Data → Validate → Duplicate Check (using duplicate_checker.py) → Save (MongoDB) → Success
