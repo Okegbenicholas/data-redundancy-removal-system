@@ -84,6 +84,11 @@ Screenshots
 ![postman first send success](image-2.png)
 ![second send duplicate](image-3.png)
 ![improve the project](image-4.png)
+![ec2 instance](image-20.png)
+![connected to the server using mobaxterm](image-21.png)
+![flask app running in the server](image-22.png)
+![flask app running in the browser](image-23.png)
+
 
 Future Improvements
 
